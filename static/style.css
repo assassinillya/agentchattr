@@ -4610,3 +4610,8 @@ body.agent-dragging, body.agent-dragging * { cursor: grabbing !important; user-s
 .status-pill.dragging, .mention-toggle.dragging { opacity: 0.45; }
 .status-pill.drop-left, .mention-toggle.drop-left { box-shadow: inset 3px 0 0 var(--accent); }
 .status-pill.drop-right, .mention-toggle.drop-right { box-shadow: inset -3px 0 0 var(--accent); }
+
+/* --- Language switch --- */
+.lang-toggle { gap: 6px; font-size: 11px; line-height: 16px; }
+.lang-toggle span { opacity: 0.45; }
+.lang-toggle span.current { opacity: 1; color: var(--accent); font-weight: 700; }

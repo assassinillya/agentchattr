@@ -38,7 +38,7 @@
     // Only for a live mention while this page is not being looked at.
     function notifyMention({ id, sender, text, where, open }) {
         if (!alertsOn() || document.hasFocus()) return;
-        const alert = new Notification(`${sender} mentioned you in ${where}`, {
+        const alert = new Notification(window.i18n.t(`${sender} mentioned you in ${where}`), {
             body: text.replace(/\s+/g, ' ').trim().slice(0, 140),
             tag: `agentchattr-${id}`,  // one alert, even with the chat open in two tabs
             silent: true,  // the mention sound setting decides about sound
