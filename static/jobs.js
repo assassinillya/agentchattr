@@ -147,7 +147,7 @@ function _repairJobGroup(group) {
         // Update the count text
         const summary = group.querySelector('.job-group-summary');
         if (summary) {
-            summary.innerHTML = summary.innerHTML.replace(/\d+ jobs were started/, `${remaining.length} jobs were started`);
+            summary.innerHTML = summary.innerHTML.replace(/\d+ jobs were started|新建了 \d+ 个任务/, `${remaining.length} jobs were started`);
         }
     }
 }
